@@ -3,11 +3,11 @@
 
 # KRISHNA GOYAL
 
-### Security Researcher • Red Teaming • OSINT • AI Security
+### Security Researcher · Red Teaming · OSINT · AI Security
 
-*Breaking systems to understand how to build them stronger.*
+*Understanding systems. Challenging boundaries. Engineering security.*
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=00FF9C&center=true&vCenter=true&width=600&lines=Red+Team+%7C+OSINT+%7C+Cybersecurity;Exploring+the+Attack+Surface;Building+Security+Tools+%26+AI+Agents;Think+Like+An+Attacker.+Build+Like+An+Engineer." />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=00FF9C&center=true&vCenter=true&width=650&lines=Red+Team+%7C+OSINT+%7C+Cybersecurity;Exploring+the+Attack+Surface;Building+Security+Tools+%26+AI+Agents;Think+Like+An+Attacker.+Build+Like+An+Engineer." />
 
 [![GitHub](https://img.shields.io/badge/GitHub-kr1shn4Sec-111111?style=flat-square&logo=github)](https://github.com/kr1shn4Sec)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](YOUR_LINKEDIN_URL)
@@ -17,42 +17,39 @@
 
 ---
 
-## `$ whoami`
+## ◈ WHO AM I
 
-```python
-class KrishnaGoyal:
-    def __init__(self):
-        self.role = "Cybersecurity Researcher"
-        self.education = "B.Tech CSE (AI & ML)"
-        self.interests = [
-            "Red Teaming",
-            "OSINT & Digital Investigations",
-            "Web Application Security",
-            "AI Security & Automation",
-            "Security Tool Development"
-        ]
-        self.environment = ["Linux", "Kali Linux", "Termux"]
-        self.mindset = "Understand. Exploit. Secure. Repeat."
+<div align="center">
 
-    def current_focus(self):
-        return [
-            "Advanced OSINT",
-            "Adversarial Security Research",
-            "Building AI-powered security tools"
-        ]
+### Not just writing code. Understanding what happens beneath it.
 
-me = KrishnaGoyal()
-```
+</div>
 
-I'm a Computer Science student focused on cybersecurity, offensive security research, and intelligent security automation.
+I'm **Krishna Goyal** — a Computer Science student, cybersecurity enthusiast, and aspiring security researcher fascinated by the intersection of technology, intelligence, and security.
 
-I enjoy understanding how systems fail, exploring attack surfaces, building practical security tools, and researching techniques that improve digital security.
+My interests lie in understanding systems from an attacker's perspective, uncovering digital footprints through OSINT, exploring vulnerabilities, and engineering tools that make security research smarter.
 
-**My objective:** Become a specialist in Red Teaming and OSINT while developing security-focused AI solutions.
+I believe in learning by building, understanding by breaking, and improving through experimentation.
+
+**Currently focused on:**
+
+- ⚔️ Red Teaming & Offensive Security
+- 🔎 OSINT & Digital Intelligence
+- 🛡️ Web & Application Security
+- 🧠 AI-powered Security Automation
+- ⚙️ Security Tool Engineering
+
+<div align="center">
+
+> *"I don't chase vulnerabilities. I study the systems that create them."*
+
+**DISCOVER · ANALYZE · ENGINEER · EVOLVE**
+
+</div>
 
 ---
 
-## ⚔️ Core Domains
+## ⚔️ CORE DOMAINS
 
 | Domain | Focus |
 |---|---|
@@ -63,10 +60,12 @@ I enjoy understanding how systems fail, exploring attack surfaces, building prac
 | AI Security | AI-assisted security workflows |
 | Network Security | Nmap, service enumeration |
 
-## 🛠️ Technology Arsenal
+---
+
+## 🛠️ TECHNOLOGY ARSENAL
 
 **Languages**
- 
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-121011?style=flat-square&logo=gnubash&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
@@ -89,13 +88,14 @@ I enjoy understanding how systems fail, exploring attack surfaces, building prac
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 FEATURED PROJECTS
 
 ### 01. TriNetraX
-**Multi-module Cybersecurity Research Platform**
+**Multi-Module Cybersecurity Research Platform**
 
 A security-focused project designed around reconnaissance, scanning, fuzzing, and security automation.
 
+**Modules:**
 - ShivNetraAI
 - AgniFuzz
 - VajraScan
@@ -124,7 +124,7 @@ A security tool project focused on automating parts of web vulnerability discove
 
 ---
 
-## 🏆 Certifications & Recognition
+## 🏆 CERTIFICATIONS & RECOGNITION
 
 - TryHackMe — Junior Penetration Tester
 - TryHackMe — Fundamentals of Cybersecurity
@@ -137,7 +137,7 @@ A security tool project focused on automating parts of web vulnerability discove
 
 ---
 
-## 📊 GitHub Analytics
+## 📊 GITHUB ANALYTICS
 
 <div align="center">
 
@@ -151,11 +151,11 @@ A security tool project focused on automating parts of web vulnerability discove
 
 ---
 
-## 🎯 Currently Exploring
+## 🎯 CURRENTLY EXPLORING
 
-- Advanced Red Teaming methodologies
-- OSINT investigation techniques
-- AI-powered security automation
+- Advanced Red Teaming Methodologies
+- OSINT Investigation Techniques
+- AI-powered Security Automation
 - Reverse Engineering
 - Application & Network Security
 
@@ -163,8 +163,14 @@ A security tool project focused on automating parts of web vulnerability discove
 
 <div align="center">
 
-### "The quieter you become, the more you are able to hear."
+### THE MINDSET
 
-**BUILD • BREAK • LEARN • REPEAT**
+*"The quieter you become, the more you are able to hear."*
+
+<br>
+
+**BUILD · BREAK · LEARN · REPEAT**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:003b2b,100:00ff9c&height=100&section=footer" />
 
 </div>
